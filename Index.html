@@ -9,7 +9,8 @@
 <body>
   <header>
     <h2 class="logo">Krizal</h2>
-    <nav>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+    <nav id="nav-links">
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
@@ -18,12 +19,9 @@
   </header>
 
   <section id="home" class="hero">
-    <!-- Video background -->
     <video autoplay muted loop id="hero-video">
-      <source src="https://cdn.pixabay.com/video/2023/01/30/148594-794221537_tiny.mp4" type="video/mp4">
+      <source src="./week1/videos/hero.mp4" type="video/mp4">
     </video>
-
-    <!-- Hero content -->
     <h1>Hello, I'm <span>Krizal</span></h1>
     <p>Beginner Web Developer</p>
     <button>View Work</button>
@@ -32,6 +30,11 @@
 
   <section id="about" class="about">
     <h2>Skills</h2>
+    <div class="skills-container">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+    </div>
     <h3>About Me</h3>
     <p>
       My name is Krizal. I am learning web development and I enjoy making
@@ -39,9 +42,20 @@
     </p>
   </section>
 
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">Project 1</div>
+      <div class="project-card">Project 2</div>
+      <div class="project-card">Project 3</div>
+    </div>
+  </section>
+
   <section id="contact" class="contact">
     <h2>Contact</h2>
     <p>Krizal7@gmail.com</p>
   </section>
+
+  <script src="./week1/script.js"></script>
 </body>
 </html>
